@@ -1,0 +1,74 @@
+/* 
+ * PyQt TDesign Label Styles
+ * This file defines styles for label widgets.
+ */
+
+/* QLabel - Text or image display */
+QLabel {
+    color: ${text_color_primary};
+    background-color: transparent;
+    font-size: ${font_size_body_medium};
+}
+
+QLabel[heading="true"] {
+    font-size: ${font_size_headline_small};
+    font-weight: 500;
+    color: ${text_color_primary};
+}
+
+QLabel[subheading="true"] {
+    font-size: ${font_size_title_medium};
+    font-weight: 500;
+    color: ${text_color_primary};
+}
+
+QLabel[caption="true"] {
+    font-size: ${font_size_body_small};
+    color: ${text_color_secondary};
+}
+
+QLabel[text="body"] {
+    font-size: ${font_size_body_medium};
+    color: ${text_color_primary};
+}
+
+QLabel[text="body-strong"] {
+    font-size: ${font_size_body_medium};
+    font-weight: 500;
+    color: ${text_color_primary};
+}
+
+QLabel[text="secondary"] {
+    font-size: ${font_size_body_medium};
+    color: ${text_color_secondary};
+}
+
+QLabel[text="placeholder"] {
+    font-size: ${font_size_body_medium};
+    color: ${text_color_placeholder};
+}
+
+QLabel[text="caption"] {
+    font-size: ${font_size_body_small};
+    color: ${text_color_secondary};
+}
+
+QLabel[status="success"] {
+    color: ${success_color};
+}
+
+QLabel[status="warning"] {
+    color: ${warning_color};
+}
+
+QLabel[status="error"] {
+    color: ${error_color};
+}
+
+QLabel[status="brand"] {
+    color: ${brand_color};
+}
+
+QLabel:disabled {
+    color: ${text_color_disabled};
+}

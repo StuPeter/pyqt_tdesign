@@ -1,0 +1,131 @@
+/* 
+ * PyQt TDesign Input Styles
+ * This file defines styles for input widgets.
+ */
+
+/* QLineEdit - Single-line text editor */
+QLineEdit {
+    background-color: ${bg_color_container};
+    color: ${text_color_primary};
+    border: 1px solid ${border_level_2_color};
+    border-radius: ${radius_default};
+    padding: 6px 12px;
+    min-height: ${comp_size_m};
+    font-size: ${font_size_body_medium};
+    selection-background-color: ${brand_color_focus};
+    selection-color: ${text_color_anti};
+}
+
+QLineEdit:hover {
+    border-color: ${brand_color_hover};
+}
+
+QLineEdit:focus {
+    border-color: ${brand_color};
+}
+
+QLineEdit:disabled {
+    background-color: ${bg_color_component_disabled};
+    color: ${text_color_disabled};
+    border-color: ${border_level_2_color};
+}
+
+QLineEdit[status="success"] {
+    border-color: ${success_color};
+}
+
+QLineEdit[status="warning"] {
+    border-color: ${warning_color};
+}
+
+QLineEdit[status="error"] {
+    border-color: ${error_color};
+}
+
+QLineEdit[size="small"] {
+    min-height: ${comp_size_s};
+    padding: 4px 8px;
+    font-size: ${font_size_body_small};
+}
+
+QLineEdit[size="large"] {
+    min-height: ${comp_size_l};
+    padding: 8px 16px;
+    font-size: ${font_size_body_large};
+}
+
+/* QTextEdit - Multi-line text editor */
+QTextEdit {
+    background-color: ${bg_color_container};
+    color: ${text_color_primary};
+    border: 1px solid ${border_level_2_color};
+    border-radius: ${radius_default};
+    padding: 6px 12px;
+    font-size: ${font_size_body_medium};
+    selection-background-color: ${brand_color_focus};
+    selection-color: ${text_color_anti};
+}
+
+QTextEdit:hover {
+    border-color: ${brand_color_hover};
+}
+
+QTextEdit:focus {
+    border-color: ${brand_color};
+}
+
+QTextEdit:disabled {
+    background-color: ${bg_color_component_disabled};
+    color: ${text_color_disabled};
+    border-color: ${border_level_2_color};
+}
+
+QTextEdit[status="success"] {
+    border-color: ${success_color};
+}
+
+QTextEdit[status="warning"] {
+    border-color: ${warning_color};
+}
+
+QTextEdit[status="error"] {
+    border-color: ${error_color};
+}
+
+/* QPlainTextEdit - Plain text editor */
+QPlainTextEdit {
+    background-color: ${bg_color_container};
+    color: ${text_color_primary};
+    border: 1px solid ${border_level_2_color};
+    border-radius: ${radius_default};
+    padding: 6px 12px;
+    font-size: ${font_size_body_medium};
+    selection-background-color: ${brand_color_focus};
+    selection-color: ${text_color_anti};
+}
+
+QPlainTextEdit:hover {
+    border-color: ${brand_color_hover};
+}
+
+QPlainTextEdit:focus {
+    border-color: ${brand_color};
+}
+
+QPlainTextEdit:disabled {
+    background-color: ${bg_color_component_disabled};
+    color: ${text_color_disabled};
+    border-color: ${border_level_2_color};
+}
+
+QPlainTextEdit[status="success"] {
+    border-color: ${success_color};
+}
+
+QPlainTextEdit[status="warning"] {
+    border-color: ${warning_color};
+}
+
+QPlainTextEdit[status="error"] {
+    border-color: ${error_color};
+}

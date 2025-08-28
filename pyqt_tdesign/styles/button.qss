@@ -1,0 +1,160 @@
+/* 
+ * PyQt TDesign Button Styles
+ * This file defines styles for button variants.
+ */
+
+/* Primary Button */
+QPushButton {
+    background-color: ${brand_color};
+    color: ${text_color_anti};
+    border: none;
+    border-radius: ${radius_default};
+    padding: 6px 16px;
+    min-height: ${comp_size_m};
+    font-size: ${font_size_body_medium};
+    font-weight: 500;
+    outline: none;
+}
+
+QPushButton:hover {
+    background-color: ${brand_color_hover};
+}
+
+QPushButton:pressed {
+    background-color: ${brand_color_active};
+}
+
+QPushButton:disabled {
+    background-color: ${brand_color_disabled};
+    color: ${text_color_disabled};
+}
+
+QPushButton:focus {
+    border: 1px solid ${brand_color_focus};
+}
+
+/* Secondary Button */
+QPushButton[flat="true"] {
+    background-color: transparent;
+    color: ${brand_color};
+    border: 1px solid ${brand_color};
+}
+
+QPushButton[flat="true"]:hover {
+    background-color: ${brand_color_light};
+    border-color: ${brand_color_hover};
+    color: ${brand_color_hover};
+}
+
+QPushButton[flat="true"]:pressed {
+    background-color: ${brand_color_light};
+    border-color: ${brand_color_active};
+    color: ${brand_color_active};
+}
+
+QPushButton[flat="true"]:disabled {
+    border-color: ${brand_color_disabled};
+    color: ${text_color_disabled};
+    background-color: transparent;
+}
+
+/* Text Button */
+QPushButton[text="true"] {
+    background-color: transparent;
+    color: ${brand_color};
+    border: none;
+    padding: 6px 8px;
+}
+
+QPushButton[text="true"]:hover {
+    color: ${brand_color_hover};
+    background-color: ${brand_color_light};
+}
+
+QPushButton[text="true"]:pressed {
+    color: ${brand_color_active};
+    background-color: ${brand_color_light_hover};
+}
+
+QPushButton[text="true"]:disabled {
+    color: ${text_color_disabled};
+    background-color: transparent;
+}
+
+/* Small Button */
+QPushButton[size="small"] {
+    padding: 2px 12px;
+    min-height: ${comp_size_s};
+    font-size: ${font_size_body_small};
+}
+
+/* Large Button */
+QPushButton[size="large"] {
+    padding: 8px 20px;
+    min-height: ${comp_size_l};
+    font-size: ${font_size_body_large};
+}
+
+/* Success Button */
+QPushButton[type="success"] {
+    background-color: ${success_color};
+}
+
+QPushButton[type="success"]:hover {
+    background-color: ${success_color_hover};
+}
+
+QPushButton[type="success"]:pressed {
+    background-color: ${success_color_active};
+}
+
+QPushButton[type="success"]:disabled {
+    background-color: ${success_color_disabled};
+}
+
+/* Warning Button */
+QPushButton[type="warning"] {
+    background-color: ${warning_color};
+}
+
+QPushButton[type="warning"]:hover {
+    background-color: ${warning_color_hover};
+}
+
+QPushButton[type="warning"]:pressed {
+    background-color: ${warning_color_active};
+}
+
+QPushButton[type="warning"]:disabled {
+    background-color: ${warning_color_disabled};
+}
+
+/* Danger Button */
+QPushButton[type="danger"] {
+    background-color: ${error_color};
+}
+
+QPushButton[type="danger"]:hover {
+    background-color: ${error_color_hover};
+}
+
+QPushButton[type="danger"]:pressed {
+    background-color: ${error_color_active};
+}
+
+QPushButton[type="danger"]:disabled {
+    background-color: ${error_color_disabled};
+}
+
+/* Round Button */
+QPushButton[round="true"] {
+    border-radius: ${radius_round};
+}
+
+/* Circle Button */
+QPushButton[circle="true"] {
+    border-radius: ${radius_circle};
+    min-width: ${comp_size_m};
+    max-width: ${comp_size_m};
+    padding: 0px;
+}
